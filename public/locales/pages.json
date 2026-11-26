@@ -1,0 +1,36 @@
+{
+  "pages": {
+    "en": {
+      "Abschlussbewertung einsammeln": "Collect final rating",
+      "Aktiv": "Active",
+      "Aktivieren": "Activate",
+      "Aktivieren & QR-Code zeigen": "Activate & show QR code",
+      "Alle Zusammenfassungen haben eine KI-Antwort.": "All summaries have an AI response.",
+      "Bei {0} ist noch keine Interaktion aktiv — die Teilnehmenden sehen „Gleich geht es los“.": "No interaction is active for {0} yet — participants see \"Starting soon\".",
+      "Bei {0} ist noch keine Interaktion aktiv.": "No interaction is active for {0} yet.",
+      "Bitte zuerst eine Veranstaltung wählen.": "Please select an event first.",
+      "Eine Veranstaltung ist dein Rahmen: darin liegen die Interaktionen in fester Reihenfolge.": "An event is your framework: it contains the interactions in a fixed order.",
+      "Einfügen": "Paste",
+      "Erste Interaktion aktivieren": "Activate first interaction",
+      "Erste Veranstaltung anlegen": "Create first event",
+      "Interaktion": "Interaction",
+      "KI-Antwort einfügen": "Paste AI response",
+      "KI-Antwort fehlt noch": "AI response missing",
+      "Keine Interaktion in diesem Filter.": "No interaction in this filter.",
+      "Lege deine erste Veranstaltung an und bereite die Interaktionen vor.": "Create your first event and prepare the interactions.",
+      "Noch keine Abschlussbewertung — zeige am Ende des Abends den QR-Code.": "No final rating yet — show the QR code at the end of the evening.",
+      "Noch keine Interaktion vorbereitet.": "No interaction prepared yet.",
+      "Noch nicht zusammengefasst": "Not yet summarized",
+      "Ohne Feedback": "No feedback",
+      "QR-Code zeigen": "Show QR code",
+      "Veranstaltung": "Event",
+      "Zusammenfassen": "Summarize",
+      "Zusammenfassung": "Summary",
+      "Zusammengefasst": "Summarized",
+      "Zusammengefasst, KI-Antwort da": "Summarized, AI response received",
+      "{0}: Aktiv ist „{1}“ — bisher {2}.": "{0}: Active is \"{1}\" — so far {2}.",
+      "„{0}“ ist jetzt aktiv": "\"{0}\" is now active"
+    }
+  },
+  "v": 1
+}

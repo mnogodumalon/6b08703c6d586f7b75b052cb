@@ -1,0 +1,38 @@
+{
+  "entities": {
+    "Interaktionen": {
+      "placeholders_set": 6,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es keine Datums- oder Preisfelder und keine numerische Berechnungskette gibt; die Reihenfolge ist nur eine Sortiernummer."
+    },
+    "Veranstaltungen": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "datum"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formel, da es kein Datumspaar und keine Mengen- oder Preisfelder gibt; die Reihenfolge der Interaktion ist kein Betrag."
+    },
+    "Feedbacks": {
+      "placeholders_set": 4,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es nur Text und eine Interaktionsauswahl gibt und keine Mengen, Preise oder Datumspaare vorhanden sind."
+    },
+    "Zusammenfassungen": {
+      "placeholders_set": 4,
+      "defaults_keys": [
+        "erstellt_am"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da es nur Texte und ein Datum gibt und die Reihenfolge der Interaktion keine sinnvolle Berechnung ergibt."
+    },
+    "Abschlussbewertungen": {
+      "placeholders_set": 6,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Feedback-Erfassung mit Text- und Auswahlfeldern ohne numerische Kette, daher keine Formeln."
+    }
+  }
+}

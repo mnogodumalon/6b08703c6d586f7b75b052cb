@@ -1,0 +1,37 @@
+{
+  "InteraktionenDialog.tsx": {
+    "veranstaltung": "Welche Veranstaltung?",
+    "reihenfolge": "z. B. 1",
+    "frage": "Welche Frage wird gestellt?",
+    "erlaeuterung": "Hintergrund zur Frage",
+    "vorprompt": "Text vor der Eingabe",
+    "endprompt": "Text nach der Eingabe"
+  },
+  "VeranstaltungenDialog.tsx": {
+    "titel": "z. B. KI-Workshop Frühling",
+    "datum": "Wann findet es statt?",
+    "ort": "z. B. Berlin, Raum 2",
+    "beschreibung": "Worum geht es?",
+    "aktive_interaktion": "Welche Interaktion?"
+  },
+  "FeedbacksDialog.tsx": {
+    "interaktion": "Welche Interaktion?",
+    "kuerzel": "z. B. MM",
+    "feedbacktext": "Was ist dir aufgefallen?",
+    "absende_id": "z. B. FB-2026-001"
+  },
+  "ZusammenfassungenDialog.tsx": {
+    "erstellt_am": "Wann wurde sie erstellt?",
+    "gesamttext": "Vorprompt, Feedbacks und Endprompt",
+    "ki_antwort": "Was hat die KI geantwortet?",
+    "interaktion": "Welche Interaktion?"
+  },
+  "AbschlussbewertungenDialog.tsx": {
+    "kuerzel": "z. B. MK-42",
+    "besonders_toll": "Was hat dir gefallen?",
+    "verbesserung": "Was können wir besser machen?",
+    "referenzstatement": "Ein Satz als Empfehlung",
+    "email": "z. B. name@beispiel.de",
+    "veranstaltung": "Welche Veranstaltung?"
+  }
+}
