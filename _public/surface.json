@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "feedback",
+      "component": "Feedback",
+      "title": "Feedback geben",
+      "link_param": {
+        "name": "veranstaltung",
+        "entity": "veranstaltungen",
+        "label_field": "titel"
+      },
+      "endpoints": [
+        {
+          "entity": "veranstaltungen",
+          "op": "list",
+          "fields": [
+            "titel",
+            "aktive_interaktion"
+          ],
+          "max_records": 500
+        },
+        {
+          "entity": "interaktionen",
+          "op": "list",
+          "fields": [
+            "veranstaltung",
+            "reihenfolge",
+            "frage",
+            "erlaeuterung"
+          ],
+          "max_records": 500
+        },
+        {
+          "entity": "feedbacks",
+          "op": "create",
+          "fields": [
+            "interaktion",
+            "feedbacktext",
+            "kuerzel",
+            "absende_id"
+          ],
+          "key_field": "absende_id"
+        }
+      ]
+    },
+    {
+      "slug": "abschlussbewertung",
+      "component": "Abschlussbewertung",
+      "title": "Abschlussbewertung",
+      "link_param": {
+        "name": "veranstaltung",
+        "entity": "veranstaltungen",
+        "label_field": "titel",
+        "secondary_field": "datum"
+      },
+      "door_per_record": true,
+      "endpoints": [
+        {
+          "entity": "veranstaltungen",
+          "op": "list",
+          "fields": [
+            "titel",
+            "datum",
+            "ort"
+          ],
+          "max_records": 100
+        },
+        {
+          "entity": "abschlussbewertungen",
+          "op": "create",
+          "fields": [
+            "kuerzel",
+            "besonders_toll",
+            "verbesserung",
+            "referenzstatement",
+            "email",
+            "einwilligung",
+            "veranstaltung"
+          ]
+        }
+      ]
+    }
+  ]
+}

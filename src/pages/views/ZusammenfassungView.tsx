@@ -5,6 +5,7 @@
  * SHOWS   Frage + Erläuterung of the interaktion above ONE editable text (Vorprompt, Feedbacks mit Kürzel,
  *         Endprompt) and a field for the KI-Antwort. Both save by themselves.
  */
+import { useEffect, useRef } from 'react';
 import { useLiveRecords } from '@/hooks/useLiveRecords';
 import { tx } from '@/i18n';
 import { LivingAppsService, extractRecordId } from '@/services/livingAppsService';
@@ -39,6 +40,29 @@ export default function ZusammenfassungView() {
     if (interaktion.fields.endprompt?.trim()) parts.push(interaktion.fields.endprompt.trim());
     return parts.join('\n\n');
   };
+
+  // a stored text that holds none of the interaktion's feedbacks is stale — compose it once on open
+  // (the editor itself only composes an empty field)
+  const autoDone = useRef<string | null>(null);
+  useEffect(() => {
+    if (!zusammenfassungenEdit || !interaktion || autoDone.current === zusammenfassungenEdit.record_id) return;
+    const stored = String(zusammenfassungenEdit.fields.gesamttext ?? '');
+    if (!stored.trim()) return;
+    const texts = feedbacks.records
+      .filter(f => extractRecordId(f.fields.interaktion) === interaktion.record_id)
+      .map(f => (f.fields.feedbacktext ?? '').trim())
+      .filter(Boolean);
+    if (!sourcesReady || texts.length === 0) return;
+    autoDone.current = zusammenfassungenEdit.record_id;
+    if (texts.some(t => stored.includes(t))) return;
+    const next = compose();
+    if (!next || !next.trim()) return;
+    const id = zusammenfassungenEdit.record_id;
+    void LivingAppsService.updateZusammenfassungenEntry(id, { gesamttext: next })
+      .then(() => zusammenfassungen.apply(id, { gesamttext: next }))
+      .catch(err => { console.error('[ZusammenfassungView] gesamttext not saved', err); });
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- once per record, when its sources are ready
+  }, [zusammenfassungenEdit?.record_id, interaktion?.record_id, sourcesReady, feedbacks.records.length]);
 
   return (
     <main className="min-h-dvh bg-background p-6 sm:p-10 text-foreground space-y-6">
